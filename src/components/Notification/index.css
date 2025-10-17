@@ -1,0 +1,17 @@
+/* Write your CSS here */
+
+.notification-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-style: solid;
+  border-width: 2px;
+  width: 500px;
+  border-color: #e5e5e5;
+  margin: 15px;
+  padding: 20px;
+}
+.cross-icon {
+  font-size: 20px;
+  width: 50px;
+}

@@ -1,0 +1,44 @@
+/* Write your CSS here */
+.alert-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.notification {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+
+.icon {
+  margin-top: 20px;
+  margin-right: 10px;
+  font-size: 30px;
+}
+
+.success {
+  color: #2dca73;
+}
+
+.error {
+  color: #ff0b37;
+}
+
+.warning {
+  color: #ffb800;
+}
+.title {
+  font-family: Roboto;
+  font-size: 24px;
+}
+.info {
+  color: #0f81e0;
+}
+.description {
+  font-family: Roboto;
+  font-size: 20px;
+  color: #475569;
+}
